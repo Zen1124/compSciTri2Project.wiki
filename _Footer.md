@@ -22,7 +22,7 @@ Every HTML file should include this basic heading. if you are using vscode, you 
 </html>
 ```
 
-### ```type``` attributes (Google)
+### `type` attributes (Google)
 
 Omit type attributes for style sheets and scripts.
 
