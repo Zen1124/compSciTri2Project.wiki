@@ -30,7 +30,7 @@ Do not use type attributes for style sheets (unless not using CSS) and scripts (
 
 Specifying type attributes in these contexts is not necessary as HTML5 implies text/css and text/javascript as defaults. This can be safely done even for older browsers.
 
-```
+```html
 <!-- Not recommended -->
 <link rel="stylesheet" href="https://www.google.com/css/maia.css"
     type="text/css">
