@@ -52,7 +52,13 @@ Also, indent them if they are child elements of a block, list, or table element.
 </ul>
 `````
 
+### Quotation Marks
 
+When making class or id names for HTML elements, use double quotation marks("") instead of single quotes ('')
+
+```html
+<div class="container"></div>
+```
 ## CSS
 
 ## Javascript
