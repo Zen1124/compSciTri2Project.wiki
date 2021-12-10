@@ -86,6 +86,9 @@ body {
   width: 50%;
 }
 ```
+### Bootstrap
+Refer to bootstrap documentation: https://getbootstrap.com/docs/5.1/getting-started/introduction/
+
 
 ## Javascript
 
