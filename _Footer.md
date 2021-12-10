@@ -37,6 +37,21 @@ Specifying type attributes in these contexts is not necessary as HTML5 implies t
 <!-- Recommended -->
 <link rel="stylesheet" href="https://www.google.com/css/maia.css">
 ```
+### Formatting (Google)
+Use a new line for every block, list, or table element, and indent every such child element.
+
+Independent of the styling of an element (as CSS allows elements to assume a different role per display property), put every block, list, or table element on a new line.
+
+Also, indent them if they are child elements of a block, list, or table element.
+
+````html
+<ul>
+  <li>Moe
+  <li>Larry
+  <li>Curly
+</ul>
+`````
+
 
 ## CSS
 
