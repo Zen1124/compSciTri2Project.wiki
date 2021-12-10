@@ -1,10 +1,12 @@
+
+***
 # **Style Guide**
 
 ## HTML
 
 ### Boilerplate code
-Every HTML file should include this basic heading. if you are using vscode, you can type h and click on html5 in the suggestions.
-
+Every HTML file should include this basic heading. if you are using vscode, you can type 'h' and click on html5 in the suggestions.
+```
 <!DOCTYPE html>
 <html lang="en">
 
@@ -18,7 +20,7 @@ Every HTML file should include this basic heading. if you are using vscode, you 
    
 </body>
 </html>
-
+```
 ## CSS
 
 ## Javascript
