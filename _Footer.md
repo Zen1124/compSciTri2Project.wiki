@@ -59,7 +59,18 @@ When making class or id names for HTML elements, use double quotation marks("") 
 ```html
 <div class="container"></div>
 ```
-## CSS
+## CSS/Bootstrap
+Styles will mostly be managed through bootstrap. However, some vanilla CSS might be used.
+
+### Block Declaration
+
+Space between selector and block. The opening brace should be on the same line of the selector as well.
+
+```css
+#video {
+  margin-top: 1em;
+}
+```
 
 ## Javascript
 
