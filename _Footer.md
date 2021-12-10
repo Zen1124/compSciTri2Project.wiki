@@ -6,7 +6,7 @@
 
 ### Boilerplate code
 Every HTML file should include this basic heading. if you are using vscode, you can type 'h' and click on html5 in the suggestions.
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 
