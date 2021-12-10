@@ -64,11 +64,26 @@ Styles will mostly be managed through bootstrap. However, some vanilla CSS might
 
 ### Block Declaration
 
-Space between selector and block. The opening brace should be on the same line of the selector as well.
+Space between selector and block. The opening brace should be on the same line as the selector as well.
 
 ```css
 #video {
   margin-top: 1em;
+}
+```
+
+### Separate Block Declarations
+
+Block declarations should be separated by one line of space.
+
+```css
+html {
+  background: #fff;
+}
+
+body {
+  margin: auto;
+  width: 50%;
 }
 ```
 
