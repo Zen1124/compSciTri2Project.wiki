@@ -1,1 +1,1 @@
-Justin, Max, Akshay
+Justin, Akshay, Max (JAM Studios)
