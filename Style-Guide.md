@@ -1,7 +1,13 @@
+## General
+
+### Naming Format
+**camelCase** should be applied to all instances that require naming, including files, variables, and functions.
+
+
 ## HTML
 
 ### Boilerplate code
-Every HTML file should include this basic heading. if you are using vscode, you can type 'h' and click on html5 in the suggestions.
+Every HTML file should include this basic heading. if you are using VScode, you can type 'h' and click on html5 in the suggestions.
 ```html
 <!DOCTYPE html>
 <html lang="en">
