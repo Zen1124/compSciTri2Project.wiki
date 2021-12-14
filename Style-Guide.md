@@ -8,13 +8,13 @@ $numberOfStudents = 20;
 getVote();
 ```
 ### PHP Tags
-All opening tags should be accompanied by a closing tag; make sure that they are lined up as well. 
+A closing tag should accompany all opening tags; make sure that they are lined up as well. 
 
 *Tip: If your editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
 
 ### End of File (EOF)
 Every file should contain one blank space and the very end to allow for easy expansion, if necessary
-```
+```PHP
 <?PHP
 echo "Learn this style guide well!
 ?>
@@ -22,29 +22,29 @@ echo "Learn this style guide well!
 ```
 
 ### Comments
-
+Comments should be used **frequently** to remind future selves of the purpose of certain sections of code and debugging commands or previous ideas.
 
 
 ### Formatting
 
-Line length MUST NOT exceed 80 characters, unless it is text
+* Line length MUST NOT exceed 80 characters unless it is text
 
-Line indentation MUST be accomplished using tabs
+* Line indentation MUST be accomplished using tabs
 
-Statements MUST be placed on their own line and MUST end with a semicolon
+* Statements MUST be placed on their own line and MUST end with a semicolon
 e.g. welcome_message();
 
-Operators MUST be surrounded by a space
+* Operators MUST be surrounded by a space
 e.g. $total = 15 + 7;, $var .= '';
 
-Unary operators MUST be attached to their variable or integer
+* Unary operators MUST be *attached* to their variable or integer
 e.g. $index++, --$index
 
-Concatenation period MUST be surrounded by a space
-e.g. echo 'Read:' . $welcome_message;
+* Concatenation period MUST be surrounded by a space
+e.g. echo "Read:" . $welcome_message;
 
-Double quotes SHOULD be used
-e.g. echo "Read: $welcome_message"; → echo 'Read: ' . $welcome_message;
+* Double quotes SHOULD be used
+e.g. echo "May ours be the noble heart.";
 
 ## HTML
 
@@ -72,7 +72,7 @@ Omit type attributes for style sheets and scripts.
 
 Do not use type attributes for style sheets (unless not using CSS) and scripts (unless not using JavaScript).
 
-Specifying type attributes in these contexts is not necessary as HTML5 implies text/css and text/javascript as defaults. This can be safely done even for older browsers.
+Specifying type attributes in these contexts is unnecessary as HTML5 implies text/css and text/javascript as defaults. This can be safely done even for older browsers.
 
 ```html
 <!-- Not recommended -->
