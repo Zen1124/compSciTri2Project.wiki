@@ -6,6 +6,10 @@
 mainPage.php
 $numberOfStudents = 20;
 getVote();
+
+Mainpage.php // Not right
+$NumberOfStudents = 20; // Incorrect
+get_Vote(); // Wrong
 ```
 ## Closing Tags
 A closing tag should accompany all opening tags; make sure that they are lined up as well. 
