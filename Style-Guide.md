@@ -219,11 +219,11 @@ Tables' names should have multiple words separated by underscores. Columns shoul
 
 ```sql 
 CREATE TABLE abk_constituents (
-    PersonID int,
-    LastName varchar(255),
-    FirstName varchar(255),
-    Address varchar(255),
-    City varchar(255)
+    personID int,
+    lastName varchar(255),
+    firstName varchar(255),
+    address varchar(255),
+    city varchar(255)
 );
 ```
 
