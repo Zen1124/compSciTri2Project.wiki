@@ -231,6 +231,21 @@ FROM allConstituents AS ac
    WHERE constituentID = 3;
 
 ```
+
+### Table Naming
+Tables' names should have multiple words separated by underscores. Columns should be in camel case.
+
+```sql 
+CREATE TABLE abk_constituents (
+    PersonID int,
+    LastName varchar(255),
+    FirstName varchar(255),
+    Address varchar(255),
+    City varchar(255)
+);
+```
+
+
 ### Selecting Multiple Columns
 When selecting multiple column, a linebreak should be added after every column
 ```sql
@@ -239,5 +254,15 @@ SELECT
   productPrice,
   quantity
 FROM products
+```
+### ```WHERE``` or ```INNER JOIN```
+In a query, the ```FROM``` statement and the ```WHERE``` statement should be separated by a line break and an indent.
+```sql
+SELECT 
+   firstName,
+   lastName, 
+FROM allConstituents 
+   WHERE constituentID = 3;
+
 ```
 Thanks! :thumbsup:
