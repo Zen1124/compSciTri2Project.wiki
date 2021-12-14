@@ -226,8 +226,18 @@ $sql = "UPDATE abk_constituents
 Root keywords should always be capitalized (SELECT, FROM, WHERE, AS, booleans, etc.)
 
 ```sql
-SELECT * FROM allConstituents AS ac WHERE constituentID = 3;
+SELECT * 
+FROM allConstituents AS ac 
+   WHERE constituentID = 3;
 
 ```
-
+### Selecting Multiple Columns
+When selecting multiple column, a linebreak should be added after every column
+```sql
+SELECT 
+  productName,
+  productPrice,
+  quantity
+FROM products
+```
 Thanks! :thumbsup:
