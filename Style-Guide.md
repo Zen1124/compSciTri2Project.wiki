@@ -9,14 +9,23 @@ getVote();
 ```
 ### PHP Tags
 All opening tags should be accompanied by a closing tag; make sure that they are lined up as well. 
+
 *Tip: If your editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
 
-End of File
+### End of File (EOF)
+Every file should contain one blank space and the very end to allow for easy expansion, if necessary
+```
+<?PHP
+
+echo "Learn this style guide well!
+?>
+    //One extra line at EOF
+```
+
 Namespaces
 Comments
 Includes
 Formatting
-Functions
 Classes
 
 ## HTML
@@ -112,4 +121,4 @@ Refer to bootstrap documentation: https://getbootstrap.com/docs/5.1/getting-star
 ## PHP
 
 ## SQL
-Keywords 
+Root keywords should always be capitalized (SELECT, FROM, WHERE, AS, etc.)
