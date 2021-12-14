@@ -47,7 +47,7 @@ exampleFunction(); // This function serves as an example for my style guide
     * e.g. ``` $index++, --$index ```
 
 * Concatenation period MUST be surrounded by a space
-    * e.g. ```php echo "Read:" . $forumRules; ```
+    * e.g. ``` echo "Read:" . $forumRules; ```
  
 * Double quotes SHOULD be used
     * e.g. ``` echo "May ours be the noble heart."; ```
