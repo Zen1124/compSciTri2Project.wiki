@@ -157,7 +157,18 @@ let addNumbers = (num1, num2) => {
     return num1 + num2
 }
 ```
+### Array Formatting
+Elements when declaring an array should be followed by a linebreak
 
+```js
+const animals = [
+    "pig",
+    "dog",
+    "lion"
+] 
+```
+
+###
 ## PHP
 
 ## SQL
