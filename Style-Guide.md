@@ -16,10 +16,10 @@ get_Vote();
 ## Closing Tags
 A closing tag should accompany all opening tags; make sure that they are lined up as well. 
 
-*Tip: If your text editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
+*Tip: If your text editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis.*
 
 ### End of File (EOF)
-Every file should contain one blank space and the very end to allow for easy expansion, if necessary
+Every file should contain one blank space and the very end to allow for easy expansion, if necessary.
 ```php
 <?php
 
@@ -39,23 +39,23 @@ exampleFunction(); // This function serves as an example for my style guide
 
 ## Formatting
 
-* Line length MUST NOT exceed 100 characters unless it is text
+* Line length MUST NOT exceed 100 characters unless it is text.
 
-* Line indentation MUST be accomplished using tabs
+* Line indentation MUST be accomplished using tabs.
 
-* Statements MUST be placed on their own line and MUST end with a semicolon
+* Statements MUST be placed on their own line and MUST end with a semicolon.
     * e.g. ``` welcomeMessage(); ```
 
-* Operators MUST be surrounded by a space, unless it is for a default setting like html5 suggestion in VSCode
+* Operators MUST be surrounded by a space in all languages, with an exception for HTML.
     * e.g. ``` $difference = 4 - 1; ```
 
-* Unary operators MUST be *attached* to their variable or integer
+* Unary operators MUST be *attached* to their variable or integer.
     * e.g. ``` $index++, --$index ```
 
-* Concatenation period MUST be surrounded by a space
+* Concatenation period MUST be surrounded by a space.
     * e.g. ``` echo "Read:" . $forumRules; ```
  
-* Double quotes SHOULD be used
+* Double quotes SHOULD be used.
     * e.g. ``` echo "May ours be the noble heart."; ```
 
 ## HTML
@@ -110,7 +110,7 @@ Also, indent them if they are child elements of a block, list, or table element.
 
 ### Quotation Marks
 
-When making class or id names for HTML elements, use double quotation marks("") instead of single quotes ('')
+When making class or id names for HTML elements, use double quotation marks("") instead of single quotes('').
 
 ```html
 <div class="container"></div>
@@ -156,7 +156,7 @@ const foo = "bar";
 let num = 2;
 ```
 ### Functions
-Functions should be declared using the ES6 arrow function
+Functions should be declared using the ES6 arrow function.
 
 ```js
 let addNumbers = (num1, num2) => {
@@ -164,7 +164,7 @@ let addNumbers = (num1, num2) => {
 }
 ```
 ### Array Formatting
-Elements when declaring an array should be followed by a linebreak
+Elements when declaring an array should be followed by a linebreak.
 
 ```js
 const animals = [
@@ -203,7 +203,7 @@ while ($row = mysqli_fetch_array($rs)) {
 ```
 
 ### SQL Queries
-SQL queries should still follow the SQL guidelines below
+SQL queries should still follow the [SQL guidelines](#SQL) below.
 
 ```php
 <?php
