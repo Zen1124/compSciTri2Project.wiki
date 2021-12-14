@@ -15,8 +15,8 @@ A closing tag should accompany all opening tags; make sure that they are lined u
 ### End of File (EOF)
 Every file should contain one blank space and the very end to allow for easy expansion, if necessary
 ```PHP
-<?php
-echo "Learn this style guide well!
+<?PHP
+     echo "Learn this style guide well!
 ?>
     //One extra line at EOF
 ```
