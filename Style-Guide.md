@@ -1,8 +1,23 @@
-## General
+# General
 
 ### Naming Format
 **camelCase** should be applied to all instances that require naming, including files, variables, and functions.
+```
+mainPage.php
+$numberOfStudents = 20;
+getVote();
+```
+### PHP Tags
+All opening tags should be accompanied by a closing tag; make sure that they are lined up as well. 
+*Tip: If your editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
 
+End of File
+Namespaces
+Comments
+Includes
+Formatting
+Functions
+Classes
 
 ## HTML
 
@@ -97,3 +112,4 @@ Refer to bootstrap documentation: https://getbootstrap.com/docs/5.1/getting-star
 ## PHP
 
 ## SQL
+Keywords 
