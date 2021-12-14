@@ -10,7 +10,7 @@ getVote();
 ## Closing Tags
 A closing tag should accompany all opening tags; make sure that they are lined up as well. 
 
-*Tip: If your editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
+*Tip: If your text editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
 
 ### End of File (EOF)
 Every file should contain one blank space and the very end to allow for easy expansion, if necessary
