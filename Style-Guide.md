@@ -1,50 +1,56 @@
 # General
 
-### Naming Format
+## Naming Format
 **camelCase** should be applied to all instances that require naming, including files, variables, and functions.
 ```
 mainPage.php
 $numberOfStudents = 20;
 getVote();
 ```
-### PHP Tags
+## Closing Tags
 A closing tag should accompany all opening tags; make sure that they are lined up as well. 
 
 *Tip: If your editor does not do it automatically, always write out the closing tags. Also applies for braces or parenthesis*
 
 ### End of File (EOF)
 Every file should contain one blank space and the very end to allow for easy expansion, if necessary
-```PHP
-<?PHP
-     echo "Learn this style guide well!
+```php
+<?php
+
+     echo "Learn this style guide well!";
+
 ?>
-    //One extra line at EOF
+    // One extra line at EOF
 ```
 
-### Comments
+## Comments
 Comments should be used **frequently** to remind future selves of the purpose of certain sections of code and debugging commands or previous ideas.
 
+Every comment should have a space immediately after the signs are placed 
+```php
+exampleFunction(); // This function serves as an example for my style guide
+``` 
 
-### Formatting
+## Formatting
 
 * Line length MUST NOT exceed 80 characters unless it is text
 
 * Line indentation MUST be accomplished using tabs
 
 * Statements MUST be placed on their own line and MUST end with a semicolon
-e.g. welcome_message();
+    * e.g. welcome_message();
 
 * Operators MUST be surrounded by a space
-e.g. $total = 15 + 7;, $var .= '';
+    * e.g. $total = 15 + 7;, $var .= '';
 
 * Unary operators MUST be *attached* to their variable or integer
-e.g. $index++, --$index
+    * e.g. $index++, --$index
 
 * Concatenation period MUST be surrounded by a space
-e.g. echo "Read:" . $welcome_message;
-
+    * e.g. echo "Read:" . $welcome_message;
+ 
 * Double quotes SHOULD be used
-e.g. echo "May ours be the noble heart.";
+    * e.g. echo "May ours be the noble heart.";
 
 ## HTML
 
@@ -139,4 +145,6 @@ Refer to bootstrap documentation: https://getbootstrap.com/docs/5.1/getting-star
 ## PHP
 
 ## SQL
-Root keywords should always be capitalized (SELECT, FROM, WHERE, AS, etc.)
+Root keywords should always be capitalized (SELECT, FROM, WHERE, AS, booleans, etc.)
+
+Thanks! :thumbsup:
