@@ -142,6 +142,22 @@ Refer to bootstrap documentation: https://getbootstrap.com/docs/5.1/getting-star
 
 ## Javascript
 
+### Variables 
+Variables should only be declared using ```const``` or ```let``` when a variable needs to be reassigned.
+
+```js
+const foo = "bar";
+let num = 2;
+```
+### Functions
+Functions should be declared using the ES6 arrow function
+
+```js
+let addNumbers = (num1, num2) => {
+    return num1 + num2
+}
+```
+
 ## PHP
 
 ## SQL
