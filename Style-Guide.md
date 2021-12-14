@@ -167,10 +167,55 @@ const animals = [
     "lion"
 ]; 
 ```
-
-###
 ## PHP
 
+### Open Tag and Closing Tag
+The opening tag should be followed by an empty line and the closing tag should be proceeded by an empty line.
+
+```php
+<?php 
+
+echo "hello world";
+
+?>
+```
+
+### Variable Naming of Values from SQL
+Variables that store values from an SQL database should indicate what database it is coming from.
+
+```php
+<?php
+
+while ($row = mysqli_fetch_array($rs)) {
+  $abkConstituentTypeID = $row['constituentTypeID'];
+  $abkConstituentType = $row['constituentType'];
+					
+  echo "<option value='$abkConstituentTypeID'>$abkConstituentType</option>";
+}
+
+?>
+```
+
+### SQL Queries
+SQL queries should still follow the SQL guidelines below
+
+```php
+<?php
+
+$sql = "UPDATE abk_constituents
+	  SET lastName = '$lastName',
+	      firstName = '$firstName',
+	      address = '$address',
+	      city = '$city',
+	      stateID = '$stateID',
+	      zipCode = '$zipCode',
+	      constituentTypeID = '$constituentTypeID'
+	  WHERE constituentID = $constituentID";
+
+?>
+```
+
+###
 ## SQL
 Root keywords should always be capitalized (SELECT, FROM, WHERE, AS, booleans, etc.)
 
