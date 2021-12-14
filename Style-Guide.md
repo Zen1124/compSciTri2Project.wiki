@@ -165,7 +165,7 @@ const animals = [
     "pig",
     "dog",
     "lion"
-] 
+]; 
 ```
 
 ###
