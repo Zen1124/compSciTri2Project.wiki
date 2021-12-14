@@ -17,7 +17,7 @@ Every file should contain one blank space and the very end to allow for easy exp
 ```PHP
 <?php
 echo "Learn this style guide well!
-?>PHP
+?>
     //One extra line at EOF
 ```
 
