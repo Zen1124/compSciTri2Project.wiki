@@ -1,7 +1,7 @@
 # General
 
 ## Naming Format
-**camelCase** should be applied to all instances that require naming, including files, variables, and functions.
+### **camelCase** should be applied to all instances that require naming, including files, variables, and functions.
 ```
 mainPage.php
 $numberOfStudents = 20;
@@ -24,7 +24,7 @@ Every file should contain one blank space and the very end to allow for easy exp
 ```
 
 ## Comments
-Comments should be used **frequently** to remind future selves of the purpose of certain sections of code and debugging commands or previous ideas.
+Comments should be used ***frequently*** to remind future selves of the purpose of certain sections of code and debugging commands or previous ideas.
 
 Every comment should have a space immediately after the signs are placed 
 ```php
