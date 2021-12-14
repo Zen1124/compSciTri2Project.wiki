@@ -39,23 +39,23 @@ exampleFunction(); // This function serves as an example for my style guide
 
 ## Formatting
 
-* Line length MUST NOT exceed 100 characters unless it is text.
+* Line length MUST NOT exceed 100 characters unless it is text
 
-* Line indentation MUST be accomplished using tabs.
+* Line indentation MUST be accomplished using tabs
 
-* Statements MUST be placed on their own line and MUST end with a semicolon.
+* Statements MUST be placed on their own line and MUST end with a semicolon
     * e.g. ``` welcomeMessage(); ```
 
-* Operators MUST be surrounded by a space in all languages, with an exception for HTML.
+* Operators MUST be surrounded by a space in all languages, with an exception for HTML
     * e.g. ``` $difference = 4 - 1; ```
 
-* Unary operators MUST be *attached* to their variable or integer.
+* Unary operators MUST be *attached* to their variable or integer
     * e.g. ``` $index++, --$index ```
 
-* Concatenation period MUST be surrounded by a space.
+* Concatenation period MUST be surrounded by a space
     * e.g. ``` echo "Read:" . $forumRules; ```
  
-* Double quotes SHOULD be used.
+* Double quotes SHOULD be used
     * e.g. ``` echo "May ours be the noble heart."; ```
 
 ## HTML
