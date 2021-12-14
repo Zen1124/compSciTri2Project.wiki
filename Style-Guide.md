@@ -147,4 +147,9 @@ Refer to bootstrap documentation: https://getbootstrap.com/docs/5.1/getting-star
 ## SQL
 Root keywords should always be capitalized (SELECT, FROM, WHERE, AS, booleans, etc.)
 
+```sql
+SELECT * FROM allConstituents AS ac WHERE constituentID = 3;
+
+```
+
 Thanks! :thumbsup:
