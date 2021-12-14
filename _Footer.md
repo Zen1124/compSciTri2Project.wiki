@@ -1,2 +1,1 @@
-Regis High School - Second Trimester Computer Science Project 
-Justin, Akshay, Max (JAM Studios)
+Regis High School - Second Trimester Computer Science Project # Justin, Akshay, Max (JAM Studios)
