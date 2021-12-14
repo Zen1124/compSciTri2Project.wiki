@@ -152,4 +152,4 @@ SELECT * FROM allConstituents AS ac WHERE constituentID = 3;
 
 ```
 
-# Thanks! :thumbsup:
+Thanks! :thumbsup:
