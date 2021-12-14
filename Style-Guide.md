@@ -3,13 +3,15 @@
 ## Naming Format
  **camelCase** should be applied to all instances that require naming: files, variables, and functions, etc.
 ```
+// Correct:
 mainPage.php
 $numberOfStudents = 20;
 getVote();
 
-Mainpage.php // Not right
-$NumberOfStudents = 20; // Incorrect
-get_Vote(); // Wrong
+// Incorrect:
+mainpage.php 
+$NumberOfStudents = 20;
+get_Vote();
 ```
 ## Closing Tags
 A closing tag should accompany all opening tags; make sure that they are lined up as well. 
