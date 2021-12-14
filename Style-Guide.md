@@ -46,8 +46,8 @@ exampleFunction(); // This function serves as an example for my style guide
 * Statements MUST be placed on their own line and MUST end with a semicolon
     * e.g. ``` welcomeMessage(); ```
 
-* Operators MUST be surrounded by a space
-    * e.g. ``` $difference= 4 - 1; ```
+* Operators MUST be surrounded by a space, unless it is for a default setting like html5 suggestion in VSCode
+    * e.g. ``` $difference = 4 - 1; ```
 
 * Unary operators MUST be *attached* to their variable or integer
     * e.g. ``` $index++, --$index ```
@@ -196,7 +196,7 @@ while ($row = mysqli_fetch_array($rs)) {
   $abkConstituentTypeID = $row['constituentTypeID'];
   $abkConstituentType = $row['constituentType'];
 					
-  echo "<option value='$abkConstituentTypeID'>$abkConstituentType</option>";
+  echo "<option value = '$abkConstituentTypeID'>$abkConstituentType</option>";
 }
 
 ?>
