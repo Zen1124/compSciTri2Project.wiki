@@ -1,7 +1,7 @@
 # General
 
 ## Naming Format
-### **camelCase** should be applied to all instances that require naming, including files, variables, and functions.
+ **camelCase** should be applied to all instances that require naming: files, variables, and functions, etc.
 ```
 mainPage.php
 $numberOfStudents = 20;
