@@ -218,7 +218,7 @@ FROM allConstituents AS ac
 Tables' names should have multiple words separated by underscores. Columns should be in camel case.
 
 ```sql 
-CREATE TABLE abk_constituents (
+CREATE TABLE abkConstituents (
     personID int,
     lastName varchar(255),
     firstName varchar(255),
